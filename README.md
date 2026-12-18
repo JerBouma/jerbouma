@@ -2,9 +2,9 @@
 
 Thank you for taking the time to visit this page!
 
-I'm Jeroen Bouma, a Quantitative Investment Strategist at a.s.r. asset management, part of one of the largest Dutch insurers. As part of the team I have contributed significantly to building and using the models behind our Solvency II internal model calculations, lifecycle investing and portfolio optimization, as well as forecasting and generative AI applications built on agentic frameworks and RAG. I also contribute to the yearly Strategic Asset Allocation through the economic scenario calibrations.
+I'm Jeroen Bouma, Quantitative AI Developer Lead at a.s.r. asset management, part of one of the largest Dutch insurers. I lead AI development across the firm: I set the quarterly roadmap, decide with teams across the business what to build first and stay hands-on in building it, on a shared platform that connects investment data, research and our existing models with AI. Before that, as Quantitative Investment Strategist, I worked on the strategic asset allocation, ALM, lifecycle investing and Solvency II internal model calculations of multi-billion euro portfolios, including the economic scenario calibrations behind the yearly allocation.
 
-Before a.s.r., I was Product Manager at OpenBB, a start-up that set out to compete with Bloomberg through open source, and I advised Dutch pension funds on ALM at PGGM. What ties these experiences together is bringing quantitative finance and Python together.
+Before a.s.r., I was Product Manager at OpenBB, a start-up that set out to compete with Bloomberg through open source, and I advised Dutch pension funds on ALM at PGGM. What ties these experiences together is bringing quantitative finance, Python and AI together.
 
 In my own time I build open-source tools for financial analysis. Together they have over 17,000 GitHub stars and 1.6 million downloads, and are used by thousands of developers, researchers and investors:
 
